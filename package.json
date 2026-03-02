@@ -1,0 +1,21 @@
+{
+  "name": "ecommerce-backend-api",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "lint": "eslint .",
+    "prepare": "echo 'Dependencies installed successfully!'"
+  },
+  "keywords": [],
+  "author": "ranem",
+  "license": "MIT",
+  "description": "Backend API",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.3"
+  }
+}

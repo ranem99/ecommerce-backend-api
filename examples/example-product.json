@@ -1,0 +1,10 @@
+{
+  "id": "1",
+  "name": "Laptop XYZ",
+  "description": "Leistungsstarker Laptop für Gaming und Arbeit.",
+  "price": 1299.99,
+  "stock": 50,
+  "category": "Electronics",
+  "createdAt": "2026-03-02T10:00:00Z",
+  "updatedAt": "2026-03-02T10:00:00Z"
+}
